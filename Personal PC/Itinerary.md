@@ -23,4 +23,3 @@
 	Reel Mall || Jing'an Kerry Centre || Plaza 466
 	TenTen Hunan Bistro (Resto)
 2:00 PM - Nanjing rd
-	Lakad all of it
